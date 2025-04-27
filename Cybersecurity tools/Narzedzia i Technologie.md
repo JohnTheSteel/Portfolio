@@ -18,5 +18,3 @@
 - Windows 10/11 
 - Parrot OS
 - Bash
-
-Może zrobić to wszystko w Notion???
