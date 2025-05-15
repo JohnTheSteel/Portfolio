@@ -2,10 +2,11 @@
 
 ### CyberSec
 - Nmap 
-- WireShark
+- WireShark  
 - tcpdump
 - Suricata
 - Splunk
+- OSINT (Google dorking, Steganografia, Shodan)
 
 ### Testowanie
 - BurpSite 
@@ -18,3 +19,9 @@
 - Windows 10/11 
 - Parrot OS
 - Bash
+
+### Framework'i
+- NIST
+- ISO/IEC 27001
+- OWASP Top 10
+- Zero Trust Architecture
