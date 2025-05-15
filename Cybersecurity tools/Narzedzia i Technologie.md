@@ -25,3 +25,4 @@
 - ISO/IEC 27001
 - OWASP Top 10
 - Zero Trust Architecture
+- OSI model
