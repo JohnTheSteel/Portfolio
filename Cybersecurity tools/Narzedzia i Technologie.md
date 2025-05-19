@@ -26,3 +26,4 @@
 - OWASP Top 10
 - Zero Trust Architecture
 - OSI model
+- GRC (Governance, Risk, and Compliance)
