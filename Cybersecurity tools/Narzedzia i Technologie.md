@@ -21,7 +21,7 @@
 - Bash
 
 ### Frameworki Standardy Bezpieczeństwa
-- NIST
+- NIST Cybersecurity Framework (CSF)
 - ISO/IEC 27001
 - OWASP Top 10
 - Zero Trust Architecture
