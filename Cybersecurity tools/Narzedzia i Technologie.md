@@ -20,7 +20,7 @@
 - Parrot OS
 - Bash
 
-### Framework'i
+### Frameworki Standardy Bezpieczeństwa
 - NIST
 - ISO/IEC 27001
 - OWASP Top 10
