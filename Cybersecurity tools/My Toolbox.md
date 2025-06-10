@@ -1,6 +1,6 @@
 # List of tools and technologies I have learned
 
-### CyberSec
+### CyberSecurity
 - Nmap 
 - WireShark  
 - tcpdump
