@@ -1,6 +1,6 @@
-# Lista narzędzi i technologii które znam
+# List of tools and technologies I have learned
 
-### CyberSec
+### CyberSecurity
 - Nmap 
 - WireShark  
 - tcpdump
@@ -8,19 +8,19 @@
 - Splunk
 - OSINT (Google dorking, Steganografia, Shodan)
 
-### Testowanie
+### Testing (QA)
 - BurpSite 
 - Jira 
 - TestRail 
 - TestLink
 
-### Generalnie przydatne
+### Systems and data manage
 - SQL (MariaDB, MySQL, PHPmyAdmin) 
 - Windows 10/11 
 - Parrot OS
 - Bash
 
-### Frameworki Standardy Bezpieczeństwa
+### Frameworks and Security Standards
 - NIST Cybersecurity Framework (CSF)
 - ISO/IEC 27001
 - OWASP Top 10
