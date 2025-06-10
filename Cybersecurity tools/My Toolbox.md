@@ -14,7 +14,7 @@
 - TestRail 
 - TestLink
 
-### Systems and data
+### Systems and data manage
 - SQL (MariaDB, MySQL, PHPmyAdmin) 
 - Windows 10/11 
 - Parrot OS
