@@ -8,10 +8,8 @@ przedstawiać poznane narzędzia, zdobyte doświadczenie i certyfikaty.
 Mam nadzieję, że pomoże Ci to zorientować się, co obecnie potrafię.
 
 Do siego.
-/n
-/n
-/n
-/n
+
+----------------------------------------------------------------------------------
 
 Hello! It's great to see you here. 👋
 
