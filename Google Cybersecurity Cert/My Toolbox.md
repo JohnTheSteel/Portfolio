@@ -6,6 +6,7 @@
 - tcpdump
 - Suricata
 - Splunk
+- DevTools
 - OSINT (Google dorking, Steganografia, Shodan)
 
 ### Testing (QA)
@@ -17,8 +18,9 @@
 ### Systems and data manage
 - SQL (MariaDB, MySQL, PHPmyAdmin) 
 - Windows 10/11 
-- Parrot OS
-- Bash
+- Kali Linux
+- Bash / PowerShell
+- GitHub
 
 ### Frameworks and Security Standards
 - NIST Cybersecurity Framework (CSF)
