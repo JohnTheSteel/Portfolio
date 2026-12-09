@@ -212,6 +212,7 @@ Wykorzystuję techniki otwartego wywiadu (Open Source Intelligence) do pozyskiwa
 - Analiza publicznie dostępnych informacji
 - Weryfikacja i korelacja danych z wielu źródeł
 
+</details> 
 
 ### Testing (QA)
 <details>
@@ -259,22 +260,164 @@ Wykorzystuję techniki otwartego wywiadu (Open Source Intelligence) do pozyskiwa
 </details>
 
 ### Systems & Administration
-- SQL (MariaDB, MySQL, PHPmyAdmin) 
-- Windows 10/11
-- Active DIrectory
-- Kali Linux
-- Bash / PowerShell
-- GitHub
+<details>
+<summary><strong>SQL (MariaDB, MySQL, phpMyAdmin)</strong></summary>
+
+- Tworzenie i wykonywanie zapytań SQL
+- Operacje SELECT, INSERT, UPDATE i DELETE
+- Korzystanie z klauzul WHERE, ORDER BY oraz JOIN
+- Tworzenie i modyfikacja tabel
+- Zarządzanie bazami danych przy użyciu phpMyAdmin
+- Podstawowa analiza i filtrowanie danych
+
+</details>
+
+<details>
+<summary><strong>Windows 10/11</strong></summary>
+
+- Instalacja i konfiguracja systemu operacyjnego
+- Zarządzanie użytkownikami i uprawnieniami
+- Konfiguracja ustawień systemowych
+- Podstawowa diagnostyka i rozwiązywanie problemów
+- Instalacja oraz konfiguracja oprogramowania
+
+</details>
+
+<details>
+<summary><strong>Active Directory</strong></summary>
+
+- Tworzenie i zarządzanie kontami użytkowników
+- Zarządzanie grupami zabezpieczeń
+- Resetowanie haseł oraz odblokowywanie kont
+- Dołączanie stacji roboczych do domeny
+- Podstawowa konfiguracja zasad Group Policy (GPO)
+
+</details>
+
+<details>
+<summary><strong>Kali Linux</strong></summary>
+
+- Praca w środowisku Linux z wykorzystaniem terminala
+- Zarządzanie plikami i uprawnieniami
+- Podstawowa administracja systemem
+- Korzystanie z narzędzi do analizy bezpieczeństwa
+- Konfiguracja środowiska laboratoryjnego
+
+</details>
+
+<details>
+<summary><strong>Bash / PowerShell</strong></summary>
+
+- Podstawowa automatyzacja zadań
+- Tworzenie prostych skryptów
+- Zarządzanie plikami i katalogami
+- Wykonywanie poleceń administracyjnych
+- Przetwarzanie danych tekstowych w terminalu
+
+</details>
+
+<details>
+<summary><strong>GitHub</strong></summary>
+
+- Zarządzanie repozytoriami kodu
+- Publikowanie i dokumentowanie projektów
+- Praca z branchami i pull requestami
+- Wykorzystanie GitHub do kontroli wersji
+- Tworzenie dokumentacji w Markdown
+
+</details>
 
 ### Frameworks and Security Standards
-- NIST Cybersecurity Framework (CSF)
-- ISO/IEC 27001
-- OWASP Top 10
-- Zero Trust Architecture
-- OSI model
-- GRC (Governance, Risk, and Compliance)
+<details>
+<summary><strong>NIST Cybersecurity Framework (CSF)</strong></summary>
+
+- Znajomość pięciu podstawowych funkcji frameworka: Identify, Protect, Detect, Respond i Recover
+- Podstawowe mapowanie działań bezpieczeństwa do kategorii NIST CSF
+- Wykorzystanie frameworka do analizy poziomu bezpieczeństwa organizacji
+- Rozumienie podejścia opartego na zarządzaniu ryzykiem
+
+</details>
+
+<details>
+<summary><strong>ISO/IEC 27001</strong></summary>
+
+- Znajomość podstaw Systemu Zarządzania Bezpieczeństwem Informacji (ISMS)
+- Rozumienie znaczenia polityk bezpieczeństwa i kontroli zabezpieczeń
+- Podstawowa znajomość podejścia opartego na ocenie ryzyka
+- Świadomość wymagań dotyczących ciągłego doskonalenia bezpieczeństwa
+
+</details>
+
+<details>
+<summary><strong>OWASP Top 10</strong></summary>
+
+- Znajomość najczęściej występujących zagrożeń aplikacji webowych
+- Identyfikacja podstawowych podatności bezpieczeństwa
+- Analiza ryzyk związanych z błędami implementacyjnymi
+- Wykorzystanie OWASP Top 10 podczas testów bezpieczeństwa aplikacji
+
+</details>
+
+<details>
+<summary><strong>Zero Trust Architecture</strong></summary>
+
+- Rozumienie zasady „Never Trust, Always Verify”
+- Znajomość koncepcji minimalnych uprawnień (Least Privilege)
+- Podstawowa wiedza na temat segmentacji dostępu
+- Świadomość znaczenia ciągłej weryfikacji użytkowników i urządzeń
+
+</details>
+
+<details>
+<summary><strong>OSI Model</strong></summary>
+
+- Znajomość siedmiowarstwowego modelu komunikacji sieciowej
+- Analiza ruchu sieciowego z wykorzystaniem modelu OSI
+- Powiązanie protokołów sieciowych z odpowiednimi warstwami
+- Wykorzystanie modelu do diagnozowania problemów sieciowych
+
+</details>
+
+<details>
+<summary><strong>GRC (Governance, Risk and Compliance)</strong></summary>
+
+- Podstawowa znajomość zarządzania ryzykiem w organizacji
+- Rozumienie zależności pomiędzy bezpieczeństwem, zgodnością i zarządzaniem
+- Identyfikacja zagrożeń i ocena ryzyka
+- Znajomość roli procedur, polityk i wymagań regulacyjnych
+
+</details>
 
 ### Design & Prototyping
-- Figma
-- yEd GraphEditor
-- Canva / Adobe Express
+<details>
+<summary><strong>Figma</strong></summary>
+
+- Tworzenie makiet (wireframes) i prototypów interfejsów
+- Projektowanie interfejsów użytkownika (UI)
+- Organizowanie komponentów i układów ekranów
+- Współpraca nad projektami i dokumentacją wizualną
+- Przygotowywanie projektów aplikacji oraz stron internetowych
+
+</details>
+
+<details>
+<summary><strong>yEd Graph Editor</strong></summary>
+
+- Tworzenie diagramów technicznych i procesowych
+- Projektowanie schematów sieci komputerowych
+- Wizualizacja architektury systemów IT
+- Tworzenie diagramów przepływu danych i procesów
+- Organizowanie oraz prezentowanie zależności między elementami systemu
+
+</details>
+
+<details>
+<summary><strong>Canva / Adobe Express</strong></summary>
+
+- Tworzenie materiałów graficznych i prezentacji
+- Projektowanie infografik oraz elementów wizualnych
+- Przygotowywanie grafik do dokumentacji i portfolio
+- Edycja oraz dostosowywanie szablonów graficznych
+- Tworzenie prostych materiałów marketingowych i edukacyjnych
+
+</details>
