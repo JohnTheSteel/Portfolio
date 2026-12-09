@@ -1,8 +1,20 @@
 # List of tools and technologies I have learned
 
+### Programming & Web Technologies
+- Java (OOP)
+- HTML
+- CSS
+- XML
+
+### Version Control & Development Tools
+- GitHub
+- InteliJ IDEA 
+- Visual Studio Code
+- Android Studio 
+
 ### CyberSecurity
-- Nmap 
-- WireShark  
+- Nmap
+- Android Wireshark
 - tcpdump
 - Suricata
 - Splunk
@@ -15,9 +27,10 @@
 - TestRail 
 - TestLink
 
-### Systems and data manage
+### Systems & Administration
 - SQL (MariaDB, MySQL, PHPmyAdmin) 
-- Windows 10/11 
+- Windows 10/11
+- Active DIrectory
 - Kali Linux
 - Bash / PowerShell
 - GitHub
@@ -29,3 +42,8 @@
 - Zero Trust Architecture
 - OSI model
 - GRC (Governance, Risk, and Compliance)
+
+### Design & Prototyping
+- Figma
+- yEd GraphEditor
+- Canva / Adobe Express
