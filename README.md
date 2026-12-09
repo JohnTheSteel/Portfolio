@@ -11,6 +11,10 @@ Do siego.
 
 
 
+
+
+
+
 Hello! It's great to see you here. 👋
 
 This repository serves as my portfolio, where I document my learning journey, showcase the tools I have explored, highlight the experience I have gained, and present the certifications I have earned.
